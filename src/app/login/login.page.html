@@ -1,4 +1,4 @@
-<ion-content [fullscreen]="true" class="login-content">
+<!-- <ion-content [fullscreen]="true" class="login-content">
   <div class="login-wrapper">
     <ion-card>
       <ion-card-header>
@@ -24,4 +24,38 @@
       </ion-card-content>
     </ion-card>
   </div>
+</ion-content> -->
+
+<ion-content >
+
+
+    <ion-grid style="background-color: #cd96f0;" >
+      <ion-row class="ion-justify-content-center ion-align-items-center" style="height: 100vh;" >
+
+        <ion-col sizeMd="6" sizeLg="3" style="margin-bottom: 50px;">
+          <ion-card>
+            <ion-card-header>
+              <ion-card-title class="ion-text-center" >Inicia sesión</ion-card-title>
+            </ion-card-header>
+            <ion-card-content>
+              <ion-list>
+                <ion-item>
+                  <ion-input labelPlacement="floating" placeholder="Ingrese email" >
+                    <div slot="label">Email</div>
+                  </ion-input>
+                </ion-item>
+                <ion-item>
+                  <ion-input labelPlacement="floating" placeholder="Ingrese password">
+                    <div slot="label">Password</div>
+                  </ion-input>
+                </ion-item>
+              </ion-list>
+              <ion-button (click)="login()" expand="block" >
+                Entrar
+              </ion-button>
+            </ion-card-content>
+          </ion-card>
+        </ion-col>
+      </ion-row>
+    </ion-grid>
 </ion-content>

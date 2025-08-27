@@ -33,7 +33,7 @@
 //   border-radius: 8px;
 // }
 
-ion-content.login-content {
+/* ion-content.login-content {
   --background: #cd96f0; // fondo violeta
 }
 
@@ -77,11 +77,11 @@ ion-label {
 ion-input {
   --color: #333; // ✅ asegura texto negro en input
 }
+  */
 
 ion-button {
-  margin-top: 16px;
   font-weight: bold;
   --background: #6a1b9a; // violeta
   --color: white;        // texto blanco
   border-radius: 8px;
-}
+} 

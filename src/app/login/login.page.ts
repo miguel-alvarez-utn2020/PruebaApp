@@ -3,10 +3,10 @@ import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { Router } from '@angular/router';
 import {
-  IonicModule,
   LoadingController,
   ToastController,
 } from '@ionic/angular';
+import { IonContent, IonGrid, IonRow, IonCol, IonItem, IonCard, IonCardContent, IonCardHeader, IonInput, IonList, IonText, IonButton, IonCardTitle } from '@ionic/angular/standalone'
 import { SupabaseService } from '../services/supabase';
 
 @Component({
@@ -14,7 +14,7 @@ import { SupabaseService } from '../services/supabase';
   templateUrl: './login.page.html',
   styleUrls: ['./login.page.scss'],
   standalone: true,
-  imports: [IonicModule, CommonModule, FormsModule],
+  imports: [CommonModule, FormsModule, IonContent, IonGrid, IonRow, IonCol, IonItem, IonCard, IonCardContent, IonCardHeader, IonInput, IonList, IonText, IonButton, IonCardTitle ],
 })
 export class LoginPage implements OnInit {
   email = '';
